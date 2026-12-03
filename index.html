@@ -304,93 +304,89 @@
   .section-head p{ color:var(--muted); margin-top:14px; font-size:1.02rem; }
 
   /* ---------- Work / case studies ---------- */
-  .case{
-    border:1px solid var(--line);
-    border-radius:12px;
-    background:var(--surface);
-    margin-bottom:24px;
-    overflow:hidden;
-  }
-  .case-head{
-    padding:28px 30px;
+  .showcase-heading{
     display:flex;
     justify-content:space-between;
-    align-items:center;
-    gap:20px;
-    cursor:pointer;
+    align-items:flex-end;
+    gap:24px;
+    margin-bottom:36px;
   }
-  .case-head:hover{ background:var(--surface-2); }
-  .case-index{ font-family:var(--font-mono); color:var(--muted); font-size:0.8rem; margin-bottom:6px; display:block; }
-  .case-head h3{ font-size:1.35rem; }
-  .case-head .tagline{ color:var(--muted); font-size:0.95rem; margin-top:6px; }
-  .case-toggle{
-    font-family:var(--font-mono);
-    font-size:1.3rem;
-    color:var(--violet);
-    flex-shrink:0;
-    width:32px; height:32px;
+  .showcase-heading .eyebrow{ margin-bottom:10px; }
+  .showcase-heading h2{ font-size:clamp(1.8rem, 3.4vw, 2.6rem); }
+  .showcase-note{ margin:0 0 7px; color:var(--muted); text-align:right; }
+  .case{
     border:1px solid var(--line);
-    border-radius:50%;
-    display:flex; align-items:center; justify-content:center;
-    transition:transform .3s ease;
-  }
-  .case.open .case-toggle{ transform:rotate(45deg); }
-
-  .case-body{
-    max-height:0;
+    border-radius:14px;
+    background:var(--surface);
+    display:flex;
+    flex-direction:column;
     overflow:hidden;
-    transition:max-height .45s ease;
-    border-top:1px solid transparent;
   }
-  .case.open .case-body{ border-top:1px solid var(--line); }
-  .case-body-inner{ padding:30px; }
-
-  .case-grid{ display:grid; grid-template-columns:1.1fr 0.9fr; gap:32px; }
-  @media (max-width: 760px){ .case-grid{ grid-template-columns:1fr; } }
-
-  .case-meta{
-    display:flex; flex-wrap:wrap; gap:8px 18px;
-    font-family:var(--font-mono); font-size:0.7rem; color:var(--muted);
-    margin-bottom:22px; padding-bottom:18px; border-bottom:1px solid var(--line);
+  .project-grid{
+    display:grid;
+    grid-template-columns:repeat(2, minmax(0, 1fr));
+    gap:22px;
   }
-  .case-meta b{ color:var(--text); font-weight:500; }
-
-  .case-block h4{
+  .project-visual{
+    min-height:230px;
+    display:grid;
+    place-items:center;
+    background:
+      radial-gradient(ellipse at 50% 35%, rgba(169,139,250,0.2), transparent 62%),
+      linear-gradient(135deg, #201a35, #12101c);
+    color:var(--muted);
     font-family:var(--font-mono);
-    font-size:0.7rem;
-    text-transform:uppercase;
-    letter-spacing:0.06em;
-    color:var(--violet);
-    margin-bottom:10px;
+    font-size:0.72rem;
   }
-  .case-block p, .case-block li{ color:var(--muted); font-size:0.94rem; }
-  .case-block ul{ margin-top:6px; }
-  .case-block li{ margin-bottom:6px; padding-left:16px; position:relative; }
-  .case-block li::before{ content:'›'; position:absolute; left:0; color:var(--violet); }
-  .case-block + .case-block{ margin-top:22px; }
-
-  .tags{ display:flex; flex-wrap:wrap; gap:8px; margin-top:16px; }
-  .tag{
-    font-family:var(--font-mono);
-    font-size:0.68rem;
+  .project-visual span{
+    border:1px dashed #514576;
+    border-radius:7px;
+    padding:9px 13px;
+  }
+  .case-head{
+    padding:22px 24px 24px;
+  }
+  .case-index{ font-family:var(--font-mono); color:var(--violet); font-size:0.68rem; margin-bottom:8px; display:block; text-transform:uppercase; letter-spacing:0.06em; }
+  .case-head h3{ font-size:1.28rem; color:var(--text); }
+  .case-head .tagline{ color:var(--muted); font-size:0.9rem; margin-top:9px; }
+  .project-link{
+    display:inline-flex;
+    margin-top:18px;
     color:var(--text);
-    border:1px solid var(--line);
-    border-radius:5px;
-    padding:5px 10px;
-    background:var(--bg);
+    font-family:var(--font-mono);
+    font-size:0.74rem;
   }
-
-  .diagram{
-    background:var(--bg);
+  .project-link:hover{ color:var(--violet); }
+  .museum-projects{ margin-top:58px; }
+  .museum-projects h3{
+    margin-bottom:18px;
+    font-size:1.35rem;
+  }
+  .museum-projects-grid{
+    display:grid;
+    grid-template-columns:repeat(3, minmax(0, 1fr));
+    gap:16px;
+  }
+  .museum-project{
+    padding:20px;
     border:1px solid var(--line);
     border-radius:10px;
-    padding:16px;
+    background:var(--surface);
   }
-  .diagram svg{ width:100%; height:auto; }
-  .diagram img{ width:100%; height:auto; display:block; border-radius:6px; }
-  .diagram-caption{
-    font-family:var(--font-mono); font-size:0.65rem; color:var(--muted);
-    margin-top:10px; text-align:center;
+  .museum-project h4{
+    margin-bottom:9px;
+    font:600 1rem/1.3 var(--font-display);
+  }
+  .museum-project p{
+    color:var(--muted);
+    font-size:0.84rem;
+  }
+  @media (max-width: 760px){
+    .project-grid{ grid-template-columns:1fr; }
+    .project-visual{ min-height:210px; }
+    .showcase-heading{ align-items:flex-start; flex-direction:column; gap:0; }
+    .showcase-note{ text-align:left; }
+    .museum-projects-grid{ grid-template-columns:1fr; }
   }
 
   /* ---------- Skills ---------- */
@@ -697,210 +693,107 @@
     </div>
   </section>
 
-  <section id="work">
+  <section id="work" class="project-showcase">
     <div class="container">
-      <div class="section-head reveal">
-        <p class="eyebrow">Hop 01</p>
-        <h2>Selected work</h2>
-        <p>Three systems that went from idea to something that actually runs — a capstone IoT platform, a healthcare tool for smart glasses, and an LLM pipeline shipped during internship.</p>
+      <div class="showcase-heading reveal">
+        <div>
+          <p class="eyebrow">Selected work</p>
+          <h2>Projects</h2>
+        </div>
+        <p class="showcase-note">Six case studies and more museum work</p>
       </div>
 
-      <div class="case reveal" data-case="1">
-        <div class="case-head">
-          <div>
-            <span class="case-index">01 / Capstone · Group 4</span>
-            <h3>FarmLink — Smart Livestock Monitoring</h3>
-            <p class="tagline">IoT-to-cloud health tracking for livestock in Qatar's climate, with real-time anomaly prediction.</p>
-          </div>
-          <span class="case-toggle">+</span>
-        </div>
-        <div class="case-body">
-          <div class="case-body-inner">
-            <div class="case-meta">
-              <span><b>Team:</b> 6-person capstone group (UDST), My role as cloud &amp; app contributor</span>
+      <div class="project-grid">
+        <div class="case reveal">
+          <div class="project-visual" aria-hidden="true"><span>Project image coming soon</span></div>
+          <div class="case-head">
+            <div>
+              <span class="case-index">01 / Qatar Museum · Mathaf</span>
+              <h3>Art Recall — Museum Recall Quiz</h3>
+              <p class="tagline">A Raspberry Pi museum quiz with RFID interactions, LED feedback, visitor accounts, and an engagement dashboard.</p>
+              <a class="project-link" href="case-studies/art-recall.html">Read case study →</a>
             </div>
-            <div class="case-grid">
-              <div>
-                <div class="case-block">
-                  <h4>Problem</h4>
-                  <p>Qatar's desert climate exposes livestock to extreme heat, most farms still rely on manual checks, and early signs of illness or heat stress are often missed until they become severe.</p>
-                </div>
-                <div class="case-block">
-                  <h4>My contribution</h4>
-                  <ul>
-                    <li>Cloud architecture and serverless data pipeline: telemetry ingestion, ML inference, and health-status storage</li>
-                    <li>Flutter mobile dashboard (FarmLink) showing live telemetry, alerts, and animal profiles for farm users</li>
-                  </ul>
-                </div>
-                <div class="case-block">
-                  <h4>System overview</h4>
-                  <p>Non-invasive wearable sensors (ESP32 + Heltec LoRa, temperature/heart-rate/motion/air-quality) send data over LoRaWAN to Azure IoT Hub, which routes it to Cosmos DB. An Azure ML endpoint running Isolation Forest flags anomalies, and the Flutter app surfaces alerts in real time. Security runs four layers deep: ESP32 Secure Boot, LoRaWAN OTAA, Azure RBAC/Key Vault, and app-side OTP with no local storage.</p>
-                </div>
-                <div class="case-block">
-                  <h4>Outcome</h4>
-                  <p>A working end-to-end prototype presented at capstone defense, later submitted as a UREP research project to extend the work further.</p>
-                </div>
-                <div class="tags">
-                  <span class="tag">Azure IoT Hub</span>
-                  <span class="tag">Cosmos DB</span>
-                  <span class="tag">Azure Functions</span>
-                  <span class="tag">Azure ML</span>
-                  <span class="tag">Flutter</span>
-                </div>
-              </div>
-              <div class="diagram">
-                <svg viewBox="0 0 260 450" xmlns="http://www.w3.org/2000/svg">
-                    <g font-family="JetBrains Mono" font-size="9">
-                        <rect x="20" y="10" width="220" height="34" rx="6"
-                            fill="#1C1730" stroke="#2C2440"/>
-                        <text x="130" y="31" text-anchor="middle" fill="#ECE7F5">
-                            Livestock Sensors
-                        </text>
-                        <line x1="130" y1="44" x2="130" y2="66" stroke="#A98BFA" stroke-width="1.5"/>
-                        <rect x="20" y="66" width="220" height="34" rx="6" fill="#1C1730" stroke="#2C2440"/>
-                        <text x="130" y="87" text-anchor="middle" fill="#ECE7F5"> Farm Edge Gateway</text>
-                        <line x1="130" y1="100" x2="130" y2="122" stroke="#A98BFA" stroke-width="1.5"/>
-                        <rect x="20" y="122" width="220" height="34" rx="6" fill="#1C1730" stroke="#2C2440"/>
-                        <text x="130" y="143" text-anchor="middle" fill="#ECE7F5">Azure IoT Hub</text>
-                        <line x1="130" y1="156" x2="130" y2="178" stroke="#A98BFA" stroke-width="1.5"/>
-                        <rect x="20" y="178" width="220" height="34" rx="6" fill="#1C1730" stroke="#2C2440"/>
-                        <text x="130" y="199" text-anchor="middle" fill="#ECE7F5">Storage Layer</text>
-                        <line x1="130" y1="212" x2="130" y2="234" stroke="#A98BFA" stroke-width="1.5"/>
-                        <rect x="20" y="234" width="220" height="34" rx="6" fill="#1C1730" stroke="#2C2440"/>
-                        <text x="130" y="255" text-anchor="middle" fill="#ECE7F5">Azure Machine Learning</text>
-                        <line x1="130" y1="268" x2="130" y2="290" stroke="#A98BFA" stroke-width="1.5"/>
-                        <rect x="20" y="290" width="220" height="34" rx="6"fill="#1C1730" stroke="#2C2440"/>
-                        <text x="130" y="311" text-anchor="middle" fill="#ECE7F5">Storage Layer</text>
-                        <line x1="130" y1="324" x2="130" y2="346" stroke="#A98BFA" stroke-width="1.5"/>
-                        <rect x="20" y="346" width="220" height="34" rx="6" fill="#0B0A14" stroke="#F2B84B"/>
-                        <text x="130" y="367" text-anchor="middle" fill="#F2B84B">Mobile Application</text>
-                        <text x="130" y="410" text-anchor="middle" font-size="8" fill="#9C93B8">Capstone: End-to-End Pipeline</text>
-                    </g>
-                    </svg>
-              </div>
+          </div>
+        </div>
+
+        <div class="case reveal">
+          <div class="project-visual" aria-hidden="true"><span>Project image coming soon</span></div>
+          <div class="case-head">
+            <div>
+              <span class="case-index">02 / Qatar Museum · Mathaf</span>
+              <h3>Timeline — Baghdad &amp; Beirut</h3>
+              <p class="tagline">A single-page art experience comparing works from Baghdad and Beirut across the same periods.</p>
+              <a class="project-link" href="case-studies/timeline.html">Read case study →</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="case reveal">
+          <div class="project-visual" aria-hidden="true"><span>Project image coming soon</span></div>
+          <div class="case-head">
+            <div>
+              <span class="case-index">03 / Qatar Museum · Mathaf</span>
+              <h3>Quire — Digital Catalogue &amp; Audio Guide</h3>
+              <p class="tagline">An English–Arabic publishing workflow and a multilingual audio guide in Arabic, English, and Filipino.</p>
+              <a class="project-link" href="case-studies/quire-catalogue.html">Read case study →</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="case reveal">
+          <div class="project-visual" aria-hidden="true"><span>Project image coming soon</span></div>
+          <div class="case-head">
+            <div>
+              <span class="case-index">04 / Capstone · Group 4</span>
+              <h3>FarmLink — Smart Livestock Monitoring</h3>
+              <p class="tagline">IoT-to-cloud health tracking for livestock in Qatar's climate, with real-time anomaly prediction.</p>
+              <a class="project-link" href="case-studies/farmlink.html">Read case study →</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="case reveal">
+          <div class="project-visual" aria-hidden="true"><span>Project image coming soon</span></div>
+          <div class="case-head">
+            <div>
+              <span class="case-index">05 / Internship</span>
+              <h3>ParamediCARE — Smart Glasses for Emergency Care</h3>
+              <p class="tagline">Voice-controlled Vuzix M400 application built for Technology Core Trading and Services.</p>
+              <a class="project-link" href="case-studies/paramedicare.html">Read case study →</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="case reveal">
+          <div class="project-visual" aria-hidden="true"><span>Project image coming soon</span></div>
+          <div class="case-head">
+            <div>
+              <span class="case-index">06 / Internship</span>
+              <h3>LLM-Automated Engineering Data Extraction</h3>
+              <p class="tagline">Automating engineering drawing and Excel data extraction for oil &amp; gas deliverables.</p>
+              <a class="project-link" href="case-studies/engineering-data-extraction.html">Read case study →</a>
             </div>
           </div>
         </div>
       </div>
 
-      <div class="case reveal" data-case="2">
-        <div class="case-head">
-          <div>
-            <span class="case-index">02 / Internship</span>
-            <h3>ParamediCARE — Smart Glasses for Emergency Care</h3>
-            <p class="tagline">Voice-controlled Vuzix M400 application built for Technology Core Trading and Services.</p>
-          </div>
-          <span class="case-toggle">+</span>
-        </div>
-        <div class="case-body">
-          <div class="case-body-inner">
-            <div class="case-grid">
-              <div>
-                <div class="case-block">
-                  <h4>Problem</h4>
-                  <p>Paramedics manually type patient information into tablets during emergencies — slow, distracting, and error-prone in exactly the moments where every second counts.</p>
-                </div>
-                <div class="case-block">
-                  <h4>What I built</h4>
-                  <ul>
-                    <li>Flutter proof-of-concept app for Vuzix M400 smart glasses, navigable by voice or touchpad</li>
-                    <li>QID / Health Card barcode scanning with Supabase connectivity for instant patient record retrieval</li>
-                    <li>Live Surgery mode: real-time face blurring for patient privacy where consent isn't given</li>
-                    <li>Wound Care: detects wound perimeter and calculates surface area, the metric physicians use to track healing</li>
-                    <li>X-ray Identification: auto-identifies body organs from a captured or gallery radiology image</li>
-                  </ul>
-                </div>
-                <div class="case-block">
-                  <h4>Outcome</h4>
-                  <p>A hands-free workflow that gets a patient's medical record onto a paramedic's display in three scans instead of a manual form.</p>
-                </div>
-                <div class="tags">
-                  <span class="tag">Flutter</span>
-                  <span class="tag">Vuzix M400</span>
-                  <span class="tag">Supabase</span>
-                  <span class="tag">Voice UI</span>
-                  <span class="tag">Computer Vision</span>
-                </div>
-              </div>
-              <div class="diagram">
-                <svg viewBox="0 0 260 320" xmlns="http://www.w3.org/2000/svg">
-                  <g font-family="JetBrains Mono" font-size="9" fill="#9C93B8">
-                    <rect x="20" y="10" width="220" height="34" rx="6" fill="#1C1730" stroke="#2C2440"/>
-                    <text x="130" y="31" text-anchor="middle" fill="#ECE7F5">Scan QID / Health Card</text>
-                    <line x1="130" y1="44" x2="130" y2="66" stroke="#A98BFA" stroke-width="1.5"/>
-                    <rect x="20" y="66" width="220" height="34" rx="6" fill="#1C1730" stroke="#2C2440"/>
-                    <text x="130" y="87" text-anchor="middle" fill="#ECE7F5">Query Patient Database</text>
-                    <line x1="130" y1="100" x2="130" y2="122" stroke="#A98BFA" stroke-width="1.5"/>
-                    <rect x="20" y="122" width="220" height="34" rx="6" fill="#1C1730" stroke="#2C2440"/>
-                    <text x="130" y="143" text-anchor="middle" fill="#ECE7F5">Stroke / Conscious Assessment</text>
-                    <line x1="130" y1="156" x2="130" y2="178" stroke="#A98BFA" stroke-width="1.5"/>
-                    <rect x="20" y="178" width="220" height="34" rx="6" fill="#1C1730" stroke="#2C2440"/>
-                    <text x="130" y="199" text-anchor="middle" fill="#ECE7F5">Structured Input Page</text>
-                    <line x1="130" y1="212" x2="130" y2="234" stroke="#A98BFA" stroke-width="1.5"/>
-                    <rect x="20" y="234" width="220" height="34" rx="6" fill="#0B0A14" stroke="#F2B84B"/>
-                    <text x="130" y="255" text-anchor="middle" fill="#F2B84B">Saved to Database</text>
-                  </g>
-                </svg>
-              </div>
-            </div>
-          </div>
+      <div class="museum-projects">
+        <h3 id="museum-projects-title">More museum work</h3>
+        <div class="museum-projects-grid">
+          <article class="museum-project">
+            <h4>Visitor Engagement Analysis</h4>
+            <p>Used Power BI with observation and survey data to explore visitor demographics, exhibition dwell time, technology use, and satisfaction.</p>
+          </article>
+          <article class="museum-project">
+            <h4>Four-Museum Collection Comparison</h4>
+            <p>Combined open-access collection datasets and APIs in Power BI to compare artists, media, techniques, and artwork timelines.</p>
+          </article>
+          <article class="museum-project">
+            <h4>Interactive Museum Robots</h4>
+            <p>Configured and tested robots for museum activities, with museum-specific content and conversational responses for visitors.</p>
+          </article>
         </div>
       </div>
-
-      <div class="case reveal" data-case="3">
-        <div class="case-head">
-          <div>
-            <span class="case-index">03 / Internship</span>
-            <h3>LLM-Automated Engineering Data Extraction</h3>
-            <p class="tagline">Automating engineering drawing and Excel data extraction for oil &amp; gas deliverables.</p>
-          </div>
-          <span class="case-toggle">+</span>
-        </div>
-        <div class="case-body">
-          <div class="case-body-inner">
-            <div class="case-grid">
-              <div>
-                <div class="case-block">
-                  <h4>Problem</h4>
-                  <p>Preparing deliverables meant manually pulling structured data out of engineering drawings and Excel datasets — repetitive work that slowed the whole pipeline down.</p>
-                </div>
-                <div class="case-block">
-                  <h4>What I built</h4>
-                  <ul>
-                    <li>LLM-based automation to extract and process engineering drawing and spreadsheet data</li>
-                    <li>Deployed the models on Azure Virtual Machines with GPU optimization to improve throughput and adoption</li>
-                  </ul>
-                </div>
-                <div class="case-block">
-                  <h4>Outcome</h4>
-                  <p>~40% reduction in manual effort and faster deliverable turnaround, plus a ~35% efficiency gain from GPU-optimized deployment on Azure.</p>
-                </div>
-                <div class="tags">
-                  <span class="tag">LLMs</span>
-                  <span class="tag">Azure VM</span>
-                  <span class="tag">GPU Optimization</span>
-                  <span class="tag">Prompt Engineering</span>
-                  <span class="tag">Python</span>
-                </div>
-              </div>
-              <div class="diagram" style="display:flex; align-items:center; justify-content:center;">
-                <svg viewBox="0 0 240 200" xmlns="http://www.w3.org/2000/svg">
-                  <g font-family="JetBrains Mono" font-size="26" font-weight="600">
-                    <text x="60" y="70" text-anchor="middle" fill="#A98BFA">40%</text>
-                    <text x="60" y="90" text-anchor="middle" font-size="8" fill="#9C93B8">FASTER TURNAROUND</text>
-                    <text x="180" y="70" text-anchor="middle" fill="#F2B84B">35%</text>
-                    <text x="180" y="90" text-anchor="middle" font-size="8" fill="#9C93B8">EFFICIENCY GAIN</text>
-                  </g>
-                  <line x1="120" y1="30" x2="120" y2="110" stroke="#2C2440" stroke-width="1"/>
-                  <text x="120" y="150" text-anchor="middle" font-family="JetBrains Mono" font-size="9" fill="#9C93B8">engineering drawings</text>
-                  <text x="120" y="164" text-anchor="middle" font-family="JetBrains Mono" font-size="9" fill="#9C93B8">→ structured deliverables</text>
-                </svg>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-
     </div>
   </section>
 
@@ -962,9 +855,9 @@
 
       <div class="timeline reveal">
         <div class="tl-item featured">
-          <span class="tl-date">Aug – Present</span>
-          <h4>Intern, Qatar Museum; Mathaf: Arab Museum of Modern Day Art</h4>
-          <p>Including technolopgy solutions using various hardware and software devices. Art Recall - helps visitors remember what they have seen during their Museum visit. Timeline - travel through different periods of Baghdad and Beirut. Artist Catalog - Mathaf's 15th anniversary, showcasing different artworks from different artists.</p>
+          <span class="tl-date">Aug 2026 – Present</span>
+          <h4>Intern, Qatar Museum; Mathaf: Arab Museum of Modern Art</h4>
+          <p>Developing digital museum experiences across visitor engagement, digital publishing, multilingual audio, data analysis, and interactive robotics — see selected museum projects above.</p>
         </div>
         <div class="tl-item featured">
           <span class="tl-date">May – July 2026</span>
@@ -1128,38 +1021,6 @@
     });
   }, { rootMargin: '-45% 0px -45% 0px', threshold: 0 });
   sections.forEach(s => sectionObserver.observe(s));
-
-  // Case study accordion
-  document.querySelectorAll('.case-head').forEach(head => {
-    head.setAttribute('tabindex', '0');
-    head.setAttribute('role', 'button');
-    const toggle = () => {
-      const case_ = head.closest('.case');
-      const body = case_.querySelector('.case-body');
-      const isOpen = case_.classList.contains('open');
-      document.querySelectorAll('.case.open').forEach(c => {
-        if (c !== case_) { c.classList.remove('open'); c.querySelector('.case-body').style.maxHeight = null; }
-      });
-      if (isOpen) {
-        case_.classList.remove('open');
-        body.style.maxHeight = null;
-      } else {
-        case_.classList.add('open');
-        body.style.maxHeight = body.scrollHeight + 'px';
-      }
-    };
-    head.addEventListener('click', toggle);
-    head.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); toggle(); } });
-  });
-
-  // Open first case by default
-  window.addEventListener('load', () => {
-    const first = document.querySelector('.case[data-case="1"]');
-    if (first) {
-      first.classList.add('open');
-      first.querySelector('.case-body').style.maxHeight = first.querySelector('.case-body').scrollHeight + 'px';
-    }
-  });
 
   // Count-up stats
   const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;

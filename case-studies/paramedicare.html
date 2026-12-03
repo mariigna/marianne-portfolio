@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="ParamediCARE: a voice-controlled smart-glasses application for emergency care by Marianne Igna.">
+  <title>ParamediCARE — Marianne Igna</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="page">
+    <header class="topbar">
+      <a href="../index.html">Marianne Igna</a>
+      <a class="back-link" href="../index.html#work">All projects</a>
+    </header>
+
+    <main>
+      <header class="hero">
+        <p class="eyebrow">02 / Internship</p>
+        <h1>ParamediCARE — Smart Glasses for Emergency Care</h1>
+        <p class="lede">A voice-controlled Flutter proof of concept for Vuzix M400 smart glasses, built for Technology Core Trading and Services to support hands-free emergency-care workflows.</p>
+        <div class="preview-placeholder" role="img" aria-label="Project image placeholder">
+          Project image coming soon
+          <span>ParamediCARE screenshots and visuals will be added here</span>
+        </div>
+      </header>
+
+      <div class="facts" aria-label="Project details">
+        <div class="fact"><span class="fact-label">Project</span><span class="fact-value">Internship proof of concept</span></div>
+        <div class="fact"><span class="fact-label">Platform</span><span class="fact-value">Vuzix M400 smart glasses</span></div>
+        <div class="fact"><span class="fact-label">Interface</span><span class="fact-value">Voice and touchpad</span></div>
+      </div>
+
+      <div class="content">
+        <div class="story">
+          <section>
+            <h2>The challenge</h2>
+            <p>Paramedics manually enter patient information on tablets during emergencies. That process can be slow, distracting, and error-prone when every second counts.</p>
+          </section>
+          <section>
+            <h2>What I built</h2>
+            <ul>
+              <li>A Flutter proof-of-concept app for Vuzix M400 smart glasses, navigable by voice or touchpad.</li>
+              <li>QID and Health Card barcode scanning, connected to Supabase for patient-record retrieval.</li>
+              <li>A Live Surgery mode that blurs faces in real time when patient consent is not given.</li>
+              <li>A Wound Care feature that detects a wound perimeter and calculates its surface area.</li>
+              <li>An X-ray Identification feature that identifies body organs from a captured or gallery radiology image.</li>
+            </ul>
+          </section>
+          <section>
+            <h2>Workflow</h2>
+            <p>The prototype starts with a QID or Health Card scan, retrieves the patient record, and supports structured assessment and input. The workflow is designed to place the relevant information on the glasses display without requiring a manual form.</p>
+            <div class="flow" aria-label="ParamediCARE workflow">
+              <span>Scan patient card</span><b>→</b><span>Retrieve record</span><b>→</b><span>Assess and enter details</span><b>→</b><span>Save to database</span>
+            </div>
+          </section>
+          <section>
+            <h2>Outcome</h2>
+            <p>The proof of concept demonstrates a hands-free workflow intended to get a patient's medical record onto a paramedic's display in three scans instead of a manual form.</p>
+          </section>
+        </div>
+
+        <aside class="side-note">
+          <h2>Tools &amp; technologies</h2>
+          <ul class="tags">
+            <li>Flutter</li><li>Vuzix M400</li><li>Supabase</li><li>Voice UI</li><li>Computer Vision</li>
+          </ul>
+        </aside>
+      </div>
+    </main>
+
+    <footer><span>© 2026 Marianne Igna</span><a href="../index.html#work">← Back to selected work</a></footer>
+  </div>
+</body>
+</html>

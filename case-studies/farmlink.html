@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="FarmLink: an IoT-to-cloud livestock health monitoring capstone project by Marianne Igna.">
+  <title>FarmLink — Marianne Igna</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="page">
+    <header class="topbar">
+      <a href="../index.html">Marianne Igna</a>
+      <a class="back-link" href="../index.html#work">All projects</a>
+    </header>
+
+    <main>
+      <header class="hero">
+        <p class="eyebrow">01 / Capstone · Group 4</p>
+        <h1>FarmLink — Smart Livestock Monitoring</h1>
+        <p class="lede">An IoT-to-cloud health tracking system for livestock in Qatar's climate, designed to flag health anomalies and give farm users a real-time mobile view.</p>
+        <div class="preview-placeholder" role="img" aria-label="Project image placeholder">
+          Project image coming soon
+          <span>FarmLink screenshots and visuals will be added here</span>
+        </div>
+      </header>
+
+      <div class="facts" aria-label="Project details">
+        <div class="fact"><span class="fact-label">Project</span><span class="fact-value">University capstone</span></div>
+        <div class="fact"><span class="fact-label">Team</span><span class="fact-value">Six-person group, UDST</span></div>
+        <div class="fact"><span class="fact-label">My role</span><span class="fact-value">Cloud and app contributor</span></div>
+      </div>
+
+      <div class="content">
+        <div class="story">
+          <section>
+            <h2>The challenge</h2>
+            <p>Qatar's desert climate exposes livestock to extreme heat. Many farms still rely on manual checks, so early signs of illness or heat stress can be missed until they become severe.</p>
+          </section>
+          <section>
+            <h2>My contribution</h2>
+            <ul>
+              <li>Contributed the cloud architecture and serverless data pipeline for telemetry ingestion, ML inference, and health-status storage.</li>
+              <li>Built the Flutter mobile dashboard to show live telemetry, alerts, and animal profiles to farm users.</li>
+            </ul>
+          </section>
+          <section>
+            <h2>How it works</h2>
+            <p>Non-invasive ESP32 and Heltec LoRa wearables collect temperature, heart rate, motion, and air-quality signals. Data travels over LoRaWAN to Azure IoT Hub and Cosmos DB. An Azure Machine Learning endpoint using Isolation Forest flags anomalies, and the Flutter app surfaces alerts.</p>
+            <div class="flow" aria-label="FarmLink data flow">
+              <span>Wearable sensors</span><b>→</b><span>LoRaWAN</span><b>→</b><span>Azure IoT Hub</span><b>→</b><span>Cosmos DB</span><b>→</b><span>Azure ML</span><b>→</b><span>Flutter app</span>
+            </div>
+          </section>
+          <section>
+            <h2>Security</h2>
+            <p>The system's security measures span ESP32 Secure Boot, LoRaWAN OTAA, Azure RBAC and Key Vault, and app-side OTP with no local storage.</p>
+          </section>
+          <section>
+            <h2>Outcome</h2>
+            <p>The team delivered a working end-to-end prototype for the capstone defense. The project was later submitted as a UREP research project to extend the work.</p>
+          </section>
+        </div>
+
+        <aside class="side-note">
+          <h2>Tools &amp; technologies</h2>
+          <ul class="tags">
+            <li>Azure IoT Hub</li><li>Cosmos DB</li><li>Azure Functions</li><li>Azure ML</li><li>Flutter</li><li>ESP32</li><li>LoRaWAN</li>
+          </ul>
+        </aside>
+      </div>
+    </main>
+
+    <footer><span>© 2026 Marianne Igna</span><a href="../index.html#work">← Back to selected work</a></footer>
+  </div>
+</body>
+</html>

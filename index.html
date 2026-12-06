@@ -338,6 +338,12 @@
     font-family:var(--font-mono);
     font-size:0.72rem;
   }
+  .project-visual img{
+    display:block;
+    width:100%;
+    height:230px;
+    object-fit:cover;
+  }
   .project-visual span{
     border:1px dashed #514576;
     border-radius:7px;
@@ -384,6 +390,7 @@
   @media (max-width: 760px){
     .project-grid{ grid-template-columns:1fr; }
     .project-visual{ min-height:210px; }
+    .project-visual img{ height:210px; }
     .showcase-heading{ align-items:flex-start; flex-direction:column; gap:0; }
     .showcase-note{ text-align:left; }
     .museum-projects-grid{ grid-template-columns:1fr; }
@@ -705,7 +712,7 @@
 
       <div class="project-grid">
         <div class="case reveal">
-          <div class="project-visual" aria-hidden="true"><span>Project image coming soon</span></div>
+          <div class="project-visual"><img src="images/art%20recall.jpeg" alt="Art Recall museum quiz"></div>
           <div class="case-head">
             <div>
               <span class="case-index">01 / Qatar Museum · Mathaf</span>
@@ -729,7 +736,7 @@
         </div>
 
         <div class="case reveal">
-          <div class="project-visual" aria-hidden="true"><span>Project image coming soon</span></div>
+          <div class="project-visual"><img src="images/quire.png" alt="Quire digital catalogue"></div>
           <div class="case-head">
             <div>
               <span class="case-index">03 / Qatar Museum · Mathaf</span>
@@ -741,7 +748,7 @@
         </div>
 
         <div class="case reveal">
-          <div class="project-visual" aria-hidden="true"><span>Project image coming soon</span></div>
+          <div class="project-visual"><img src="images/capstoneanimal.jpeg" alt="FarmLink livestock monitoring capstone"></div>
           <div class="case-head">
             <div>
               <span class="case-index">04 / Capstone · Group 4</span>
@@ -753,7 +760,7 @@
         </div>
 
         <div class="case reveal">
-          <div class="project-visual" aria-hidden="true"><span>Project image coming soon</span></div>
+          <div class="project-visual"><img src="images/vuzix.png" alt="ParamediCARE Vuzix smart glasses"></div>
           <div class="case-head">
             <div>
               <span class="case-index">05 / Internship</span>
@@ -765,7 +772,7 @@
         </div>
 
         <div class="case reveal">
-          <div class="project-visual" aria-hidden="true"><span>Project image coming soon</span></div>
+          <div class="project-visual"><img src="images/llm.png" alt="LLM engineering data extraction cover"></div>
           <div class="case-head">
             <div>
               <span class="case-index">06 / Internship</span>
@@ -922,10 +929,10 @@
                 <h2>Marianne</h2>
             </div>
             <div class="about-gallery">
-                <img src="images/me1.jpg">
-                <img src="images/me2.jpg">
-                <img src="images/me3.jpg">
-                <img src="images/me4.jpg">
+                <img src="images/me/me1.jpg" alt="Marianne">
+                <img src="images/me/me2.jpg" alt="Marianne">
+                <img src="images/me/me3.jpg" alt="Marianne">
+                <img src="images/me/me4.jpg" alt="Marianne">
             </div>
         </div>
         <div class="about-grid">

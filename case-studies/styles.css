@@ -103,28 +103,18 @@ h1 {
   font-size: clamp(1.05rem, 2vw, 1.25rem);
 }
 
-.preview-placeholder {
-  display: grid;
-  min-height: 260px;
+.project-cover {
   margin: 34px 0 0;
-  place-items: center;
-  border: 1px dashed #514576;
+  overflow: hidden;
   border-radius: 14px;
-  background:
-    radial-gradient(ellipse at 50% 30%, rgba(169, 139, 250, 0.16), transparent 60%),
-    var(--surface);
-  color: var(--muted);
-  font: 0.78rem var(--mono);
-  letter-spacing: 0.04em;
-  text-align: center;
+  background: var(--surface);
 }
 
-.preview-placeholder span {
+.project-cover img {
   display: block;
-  margin-top: 6px;
-  color: #70678b;
-  font: 0.7rem var(--body);
-  letter-spacing: 0;
+  width: 100%;
+  height: clamp(220px, 38vw, 420px);
+  object-fit: contain;
 }
 
 .facts {
@@ -266,8 +256,8 @@ footer {
     padding-top: 54px;
   }
 
-  .preview-placeholder {
-    min-height: 190px;
+  .project-cover img {
+    height: 220px;
   }
 
   .facts {
